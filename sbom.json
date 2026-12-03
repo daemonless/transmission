@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T11:06:06Z",
+  "generated": "2026-12-03T10:14:56Z",
   "image": "transmission",
   "tags": {
     "pkg-amd64": {
-      "app_version": "4.1.4",
+      "app_version": "4.1.4_1",
       "arch": "amd64",
-      "generated": "2026-12-02T11:05:36Z",
+      "generated": "2026-12-03T10:14:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -273,7 +273,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0"
+            "version": "8.23.0_1"
           },
           {
             "licenses": [
@@ -295,7 +295,7 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
@@ -330,7 +330,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libevent",
-            "version": "2.1.13"
+            "version": "2.1.13_1"
           },
           {
             "licenses": [
@@ -345,7 +345,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.10.0_3,1"
           },
           {
             "licenses": [
@@ -359,7 +359,7 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.70.0_1"
           },
           {
             "licenses": [
@@ -373,7 +373,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libssh2",
-            "version": "1.11.1_1,3"
+            "version": "1.11.1_2,3"
           },
           {
             "licenses": [
@@ -382,7 +382,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2"
+            "version": "1.4.2_1"
           },
           {
             "licenses": [
@@ -396,7 +396,7 @@
               "BSD3CLAUSE"
             ],
             "name": "miniupnpc",
-            "version": "2.3.3_1"
+            "version": "2.3.3_2"
           },
           {
             "licenses": [
@@ -424,14 +424,14 @@
               "GPLv3+"
             ],
             "name": "transmission-daemon",
-            "version": "4.1.4"
+            "version": "4.1.4_1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "transmission-web",
-            "version": "4.1.4"
+            "version": "4.1.4_1"
           },
           {
             "licenses": [
@@ -439,7 +439,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [],
