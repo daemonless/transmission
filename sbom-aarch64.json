@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T12:58:02Z",
+  "generated": "2026-12-04T15:59:35Z",
   "image": "transmission",
   "tags": {
     "pkg-aarch64": {
       "app_version": "4.1.4",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:56:09Z",
+      "generated": "2026-12-04T15:57:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -465,9 +465,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "4.1.4",
+      "app_version": "4.1.4_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:56:13Z",
+      "generated": "2026-12-04T15:57:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -714,7 +714,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1_1,1"
+            "version": "1.2.1_2,1"
           },
           {
             "licenses": [
@@ -735,7 +735,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0"
+            "version": "8.23.0_1"
           },
           {
             "licenses": [
@@ -757,7 +757,7 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
@@ -792,7 +792,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libevent",
-            "version": "2.1.13"
+            "version": "2.1.13_1"
           },
           {
             "licenses": [
@@ -807,7 +807,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.11.1,1"
+            "version": "1.11.1_1,1"
           },
           {
             "licenses": [
@@ -821,7 +821,7 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0"
+            "version": "1.71.0_1"
           },
           {
             "licenses": [
@@ -835,7 +835,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libssh2",
-            "version": "1.11.1_1,3"
+            "version": "1.11.1_2,3"
           },
           {
             "licenses": [
@@ -844,7 +844,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2"
+            "version": "1.4.2_1"
           },
           {
             "licenses": [
@@ -858,7 +858,7 @@
               "BSD3CLAUSE"
             ],
             "name": "miniupnpc",
-            "version": "2.3.3_1"
+            "version": "2.3.5_1"
           },
           {
             "licenses": [
@@ -872,7 +872,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -886,14 +886,14 @@
               "GPLv3+"
             ],
             "name": "transmission-daemon",
-            "version": "4.1.4"
+            "version": "4.1.4_1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "transmission-web",
-            "version": "4.1.4"
+            "version": "4.1.4_1"
           },
           {
             "licenses": [
@@ -901,7 +901,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [],
