@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T10:14:56Z",
+  "generated": "2026-12-13T23:11:28Z",
   "image": "transmission",
   "tags": {
     "pkg-amd64": {
-      "app_version": "4.1.4_1",
+      "app_version": "4.1.5_1",
       "arch": "amd64",
-      "generated": "2026-12-03T10:14:20Z",
+      "generated": "2026-12-13T23:10:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -259,7 +259,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -309,7 +309,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -403,7 +403,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -424,14 +424,14 @@
               "GPLv3+"
             ],
             "name": "transmission-daemon",
-            "version": "4.1.4_1"
+            "version": "4.1.5_1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "transmission-web",
-            "version": "4.1.4_1"
+            "version": "4.1.5_1"
           },
           {
             "licenses": [
