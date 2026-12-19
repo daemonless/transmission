@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T15:35:31Z",
+  "generated": "2026-12-19T09:54:20Z",
   "image": "transmission",
   "tags": {
     "pkg-amd64": {
       "app_version": "4.1.5_1",
       "arch": "amd64",
-      "generated": "2026-12-13T23:10:59Z",
+      "generated": "2026-12-19T09:48:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -467,7 +467,7 @@
     "pkg-latest-amd64": {
       "app_version": "4.1.5_1",
       "arch": "amd64",
-      "generated": "2026-12-15T15:34:47Z",
+      "generated": "2026-12-19T09:52:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
