@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T20:04:59Z",
+  "generated": "2026-12-19T11:57:11Z",
   "image": "transmission",
   "tags": {
     "pkg-aarch64": {
       "app_version": "4.1.4_1",
       "arch": "aarch64",
-      "generated": "2026-12-15T20:02:31Z",
+      "generated": "2026-12-19T11:55:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,7 +259,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -465,9 +465,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "4.1.4_1",
+      "app_version": "4.1.5_1",
       "arch": "aarch64",
-      "generated": "2026-12-15T20:02:36Z",
+      "generated": "2026-12-19T11:55:31Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -721,7 +721,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -735,7 +735,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -844,7 +844,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -886,14 +886,14 @@
               "GPLv3+"
             ],
             "name": "transmission-daemon",
-            "version": "4.1.4_1"
+            "version": "4.1.5_1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "transmission-web",
-            "version": "4.1.4_1"
+            "version": "4.1.5_1"
           },
           {
             "licenses": [
@@ -901,7 +901,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
