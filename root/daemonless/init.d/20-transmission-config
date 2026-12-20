@@ -6,14 +6,19 @@ PUID=${PUID:-1000}
 PGID=${PGID:-1000}
 
 # Update transmission user/group IDs if different from default
-if [ "$PUID" != "921" ] || [ "$PGID" != "921" ]; then
+if [ "$(id -u)" = 0 ] && { [ "$PUID" != "921" ] || [ "$PGID" != "921" ]; }; then
     echo "Setting transmission UID:GID to $PUID:$PGID"
     pw groupmod transmission -g "$PGID" 2>/dev/null || true
 fi
 
-# Ensure directories exist and have correct ownership
-mkdir -p /config /downloads/complete /downloads/incomplete /watch
-chown -R bsd:bsd /config /downloads /watch
+# Ensure directories exist; never chown /downloads or /watch (user mounts).
+mkdir -p /config /downloads /watch 2>/dev/null || true
+if [ "$(id -u)" = 0 ]; then
+    chown -R bsd:bsd /config
+    dsu bsd mkdir -p /downloads/complete /downloads/incomplete 2>/dev/null || true
+else
+    mkdir -p /downloads/complete /downloads/incomplete 2>/dev/null || true
+fi
 
 # Create default settings.json if it doesn't exist
 if [ ! -f /config/settings.json ]; then
@@ -35,7 +40,9 @@ if [ ! -f /config/settings.json ]; then
     "peer-port": 51413
 }
 EOF
-    chown bsd:bsd /config/settings.json
+    if [ "$(id -u)" = 0 ]; then
+        chown bsd:bsd /config/settings.json
+    fi
 fi
 
 if [ -n "${PASS}" ]; then
