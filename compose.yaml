@@ -12,6 +12,9 @@ x-daemonless:
   mlock: false
   upstream_binary: false
   appjail: true
+  login:
+    user: "${USER:-transmission}"
+    password: "${PASS}"
 
   docs:
     env:
