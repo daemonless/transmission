@@ -3,7 +3,7 @@ name: transmission
 x-daemonless:
   title: "Transmission"
   icon: ":simple-transmission:"
-  category: "Downloaders"
+  category: "Media Automation"
   description: "Lightweight BitTorrent client with a web UI for managing torrent downloads."
   upstream_url: "https://github.com/transmission/transmission"
   web_url: "https://transmissionbt.com/"
